@@ -1,0 +1,13 @@
+{
+  "appId": "delevey",
+  "appName": "Moto",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#c32c2c"
+  },
+  "server": {
+    "url": "https://delivery.tamleng29.workers.dev",
+    "cleartext": false
+  }
+}
